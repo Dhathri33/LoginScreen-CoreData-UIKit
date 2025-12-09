@@ -6,8 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3A1D6F962EE89EEB00A2E836 /* User+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1D6F952EE89EEB00A2E836 /* User+CoreDataProperties.swift */; };
+		3A1D6F972EE89EEB00A2E836 /* User+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A1D6F942EE89EEB00A2E836 /* User+CoreDataClass.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3A1D6F792EE89E0200A2E836 /* LoginScreen-CoreData-UIKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "LoginScreen-CoreData-UIKit.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A1D6F942EE89EEB00A2E836 /* User+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User+CoreDataClass.swift"; sourceTree = "<group>"; };
+		3A1D6F952EE89EEB00A2E836 /* User+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User+CoreDataProperties.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -45,6 +52,8 @@
 		3A1D6F702EE89E0200A2E836 = {
 			isa = PBXGroup;
 			children = (
+				3A1D6F942EE89EEB00A2E836 /* User+CoreDataClass.swift */,
+				3A1D6F952EE89EEB00A2E836 /* User+CoreDataProperties.swift */,
 				3A1D6F7B2EE89E0200A2E836 /* LoginScreen-CoreData-UIKit */,
 				3A1D6F7A2EE89E0200A2E836 /* Products */,
 			);
@@ -132,6 +141,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A1D6F962EE89EEB00A2E836 /* User+CoreDataProperties.swift in Sources */,
+				3A1D6F972EE89EEB00A2E836 /* User+CoreDataClass.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
